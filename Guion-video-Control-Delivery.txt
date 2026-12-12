@@ -8,7 +8,7 @@ Lee con calma: hay tiempo de sobra en cada escena.
 
 1. [0:00 - 0:08]  En pantalla: Portada
 
-Esto es Control Delivery: una central, tres cocinas y todos los repartidores, en una sola pantalla.
+Te presentamos Control Delivery: una central, tres cocinas y todos los repartidores, en una sola pantalla.
 
 ------------------------------------------------
 
@@ -20,7 +20,7 @@ Aquí la central ve, a la vez, los pedidos, las cocinas y dónde está cada repa
 
 3. [0:16 - 0:26]  En pantalla: Se anota un pedido nuevo
 
-Llega un pedido. Da igual si es por teléfono, por WhatsApp o por la web: la central lo anota en unos segundos.
+Entra un pedido nuevo. Da igual si llega por teléfono, por WhatsApp o por la web: la central lo anota en unos segundos.
 
 ------------------------------------------------
 
@@ -32,7 +32,7 @@ El sistema sugiere la cocina que corresponde a esa zona. Pero la decisión es si
 
 5. [0:35 - 0:43]  En pantalla: Se elige el repartidor y se envía
 
-Después elige al repartidor. Ve quién está más cerca y quién está libre, y lo envía con un clic.
+Después elige al repartidor. Puede ver quién está más cerca y quién está libre, y lo envía con un clic.
 
 ------------------------------------------------
 
@@ -50,7 +50,7 @@ Avisa cuando empieza a prepararlo y cuando está listo para recoger.
 
 8. [0:55 - 1:04]  En pantalla: Móvil del repartidor
 
-Al repartidor le llega al móvil, con dónde recoger y dónde entregar. Confirma, recoge y sale.
+Al repartidor le llega un aviso al móvil. Ahí ve la cocina de recogida y la dirección de entrega. Confirma, recoge y sale.
 
 ------------------------------------------------
 
@@ -74,21 +74,21 @@ Control Delivery. La central decide, y todos lo ven al momento.
 
 GUION SEGUIDO (para pegar en una app de voz)
 
-Esto es Control Delivery: una central, tres cocinas y todos los repartidores, en una sola pantalla.
+Te presentamos Control Delivery: una central, tres cocinas y todos los repartidores, en una sola pantalla.
 
 Aquí la central ve, a la vez, los pedidos, las cocinas y dónde está cada repartidor.
 
-Llega un pedido. Da igual si es por teléfono, por WhatsApp o por la web: la central lo anota en unos segundos.
+Entra un pedido nuevo. Da igual si llega por teléfono, por WhatsApp o por la web: la central lo anota en unos segundos.
 
 El sistema sugiere la cocina que corresponde a esa zona. Pero la decisión es siempre de la central.
 
-Después elige al repartidor. Ve quién está más cerca y quién está libre, y lo envía con un clic.
+Después elige al repartidor. Puede ver quién está más cerca y quién está libre, y lo envía con un clic.
 
 La cocina recibe el pedido al momento, y solo ve los suyos.
 
 Avisa cuando empieza a prepararlo y cuando está listo para recoger.
 
-Al repartidor le llega al móvil, con dónde recoger y dónde entregar. Confirma, recoge y sale.
+Al repartidor le llega un aviso al móvil. Ahí ve la cocina de recogida y la dirección de entrega. Confirma, recoge y sale.
 
 La central sigue el trayecto en el mapa, hasta que el pedido está entregado.
 
