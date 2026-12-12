@@ -1,0 +1,97 @@
+﻿GUION - VIDEO DEMO CONTROL DELIVERY
+Duración: 1:36
+
+Cómo usarlo: graba cada frase por separado y colócala en el minuto indicado.
+Lee con calma: hay tiempo de sobra en cada escena.
+
+================================================
+
+1. [0:00 - 0:08]  En pantalla: Portada
+
+Esto es Control Delivery: una central, tres cocinas y todos los repartidores, en una sola pantalla.
+
+------------------------------------------------
+
+2. [0:08 - 0:16]  En pantalla: Mapa general de la central
+
+Aquí la central ve, a la vez, los pedidos, las cocinas y dónde está cada repartidor.
+
+------------------------------------------------
+
+3. [0:16 - 0:26]  En pantalla: Se anota un pedido nuevo
+
+Llega un pedido. Da igual si es por teléfono, por WhatsApp o por la web: la central lo anota en unos segundos.
+
+------------------------------------------------
+
+4. [0:26 - 0:35]  En pantalla: Se elige la cocina
+
+El sistema sugiere la cocina que corresponde a esa zona. Pero la decisión es siempre de la central.
+
+------------------------------------------------
+
+5. [0:35 - 0:43]  En pantalla: Se elige el repartidor y se envía
+
+Después elige al repartidor. Ve quién está más cerca y quién está libre, y lo envía con un clic.
+
+------------------------------------------------
+
+6. [0:43 - 0:49]  En pantalla: Pantalla de la cocina
+
+La cocina recibe el pedido al momento, y solo ve los suyos.
+
+------------------------------------------------
+
+7. [0:49 - 0:55]  En pantalla: La cocina prepara y marca como listo
+
+Avisa cuando empieza a prepararlo y cuando está listo para recoger.
+
+------------------------------------------------
+
+8. [0:55 - 1:04]  En pantalla: Móvil del repartidor
+
+Al repartidor le llega al móvil, con dónde recoger y dónde entregar. Confirma, recoge y sale.
+
+------------------------------------------------
+
+9. [1:04 - 1:17]  En pantalla: La moto avanza en el mapa y se entrega
+
+La central sigue el trayecto en el mapa, hasta que el pedido está entregado.
+
+------------------------------------------------
+
+10. [1:17 - 1:29]  En pantalla: Se cambia la cocina y el repartidor
+
+¿Cambio de planes? La central puede pasar el pedido a otra cocina, o dárselo a otro repartidor.
+
+------------------------------------------------
+
+11. [1:29 - 1:36]  En pantalla: Pantalla final
+
+Control Delivery. La central decide, y todos lo ven al momento.
+
+------------------------------------------------
+
+GUION SEGUIDO (para pegar en una app de voz)
+
+Esto es Control Delivery: una central, tres cocinas y todos los repartidores, en una sola pantalla.
+
+Aquí la central ve, a la vez, los pedidos, las cocinas y dónde está cada repartidor.
+
+Llega un pedido. Da igual si es por teléfono, por WhatsApp o por la web: la central lo anota en unos segundos.
+
+El sistema sugiere la cocina que corresponde a esa zona. Pero la decisión es siempre de la central.
+
+Después elige al repartidor. Ve quién está más cerca y quién está libre, y lo envía con un clic.
+
+La cocina recibe el pedido al momento, y solo ve los suyos.
+
+Avisa cuando empieza a prepararlo y cuando está listo para recoger.
+
+Al repartidor le llega al móvil, con dónde recoger y dónde entregar. Confirma, recoge y sale.
+
+La central sigue el trayecto en el mapa, hasta que el pedido está entregado.
+
+¿Cambio de planes? La central puede pasar el pedido a otra cocina, o dárselo a otro repartidor.
+
+Control Delivery. La central decide, y todos lo ven al momento.
